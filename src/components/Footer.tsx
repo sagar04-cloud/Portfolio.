@@ -14,6 +14,7 @@ const Footer: React.FC = () => {
 
 
         <div className="flex flex-wrap justify-center gap-6 text-xs text-slate-400 font-medium">
+          <a href="/hire-freelance-developer" className="hover:text-white transition-colors">Hire Freelancer</a>
           <a href="/projects" className="hover:text-white transition-colors">Projects</a>
           <a href="/services" className="hover:text-white transition-colors">Services</a>
           <a href="/projects/talentpath-solutions" className="hover:text-white transition-colors">TalentPath Solutions</a>
